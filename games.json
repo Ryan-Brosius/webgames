@@ -1,6 +1,28 @@
 {
     "games": [
         {
+            "slug": "whodunsort",
+            "title": "Whodunsort",
+            "url": "/Whodunsort/",
+            "pitch": "Watch a list get sorted step by step, then name the sorting algorithm that did it.",
+            "preview": "/Whodunsort/media/preview.png",
+            "tags": [
+                "daily",
+                "programming",
+                "algorithms",
+                "casebook",
+                "world stats"
+            ],
+            "tape": "#39ff88",
+            "isNew": true,
+            "counter": "whodunsort-visits",
+            "save": {
+                "key": "whodunsort:v1",
+                "history": "stats.history",
+                "streak": "stats.streak"
+            }
+        },
+        {
             "slug": "mandala",
             "title": "Mandala",
             "url": "/Mandala/",

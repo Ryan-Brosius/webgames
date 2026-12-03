@@ -45,10 +45,10 @@ Load the shared config, then the kit, then your game:
 <script src="kit/kit.js"></script>
 <script src="js/game.js"></script>
 ```
-Then in your game: `Kit.today()` for the puzzle number, `Kit.rng('mygame-' + day)` for the seeded puzzle, `Kit.store()` / `Kit.recordDaily()` for stats, `Kit.share()`, `Kit.levelUrl()` / `Kit.decodeLevel()` for player-made levels, `Kit.visit('mygame')`, and `Kit.world.submit()` / `Kit.world.fetch()` for worldwide result buckets. Put `<div class="ad-slot" data-slot="belowGame"></div>` where an ad may go. See Mandala for a complete example.
+Then in your game: `Kit.today()` for the puzzle number, `Kit.rng('mygame-' + day)` for the seeded puzzle, `Kit.store()` / `Kit.recordDaily()` for stats, `Kit.share()`, `Kit.levelUrl()` / `Kit.decodeLevel()` for player-made levels, `Kit.visit('mygame')`, and `Kit.world.submit()` / `Kit.world.fetch()` for worldwide result buckets. Put `<div class="ad-slot" data-slot="belowGame"></div>` where an ad may go. See Mandala or Whodunsort for complete examples.
 
 ## Ads (Ryan only)
-Ads are **off** until `adsenseClient` in `site-config.js` is filled in. Then every game that has ad slots shows them: Mandala and Enginedle. Determindle never shows ads.
+Ads are **off** until `adsenseClient` in `site-config.js` is filled in. Then every game that has ad slots shows them: Whodunsort, Mandala and Enginedle. Determindle never shows ads.
 1. Get AdSense approved for `ryanbrosius.com`. The `ads.txt` file must go at the domain root, which means the `Ryan-Brosius.github.io` repo.
 2. Create two display ad units (horizontal, responsive): one for below the game, one for the results card.
 3. Fill in `adsenseClient` (`ca-pub-...`) and `adSlots.belowGame` / `adSlots.endCard` in `site-config.js`, then push this repo.
