@@ -6,59 +6,21 @@
             "url": "/Mandala/",
             "pitch": "Drag a seed across the complex plane until your fractal blooms into today's pattern.",
             "preview": "/Mandala/media/preview.png",
-            "tags": ["daily", "math", "fractals", "creator", "world stats"],
+            "tags": [
+                "daily",
+                "math",
+                "fractals",
+                "creator",
+                "world stats"
+            ],
             "tape": "#c9a7f2",
             "isNew": true,
             "counter": "mandala-visits",
-            "save": { "key": "mandala:v1", "history": "stats.history", "streak": "stats.streak" }
-        },
-        {
-            "slug": "halvsies",
-            "title": "Halvsies",
-            "url": "/Halvsies/",
-            "pitch": "Five cakes, one straight cut each. Can you slice them exactly in half?",
-            "preview": "/Halvsies/media/preview.png",
-            "tags": ["daily", "skill", "level editor", "world stats"],
-            "tape": "#f2a7b8",
-            "isNew": true,
-            "counter": "halvsies-visits",
-            "save": { "key": "halvsies:v1", "history": "stats.history", "streak": "stats.streak" }
-        },
-        {
-            "slug": "bankshot",
-            "title": "Bankshot",
-            "url": "/Bankshot/",
-            "pitch": "Bank one neon ball off the walls to grab every star. Beat Bankbot's par.",
-            "preview": "/Bankshot/media/preview.png",
-            "tags": ["daily", "physics", "table builder", "world stats"],
-            "tape": "#7fe8f0",
-            "isNew": true,
-            "counter": "bankshot-visits",
-            "save": { "key": "bankshot:v1", "history": "stats.history", "streak": "stats.streak" }
-        },
-        {
-            "slug": "penned",
-            "title": "Penned",
-            "url": "/Penned/",
-            "pitch": "Fence in every sheep, keep out the wolves, and use the least fence you can.",
-            "preview": "/Penned/media/preview.png",
-            "tags": ["daily", "logic", "field builder", "world stats"],
-            "tape": "#b7e08f",
-            "isNew": true,
-            "counter": "penned-visits",
-            "save": { "key": "penned:v1", "history": "stats.history", "streak": "stats.streak" }
-        },
-        {
-            "slug": "beanjar",
-            "title": "Beanjar",
-            "url": "/Beanjar/",
-            "pitch": "The county-fair jar game, daily. Guess the count, then see what the crowd guessed.",
-            "preview": "/Beanjar/media/preview.png",
-            "tags": ["daily", "estimation", "jar builder", "crowd stats"],
-            "tape": "#f6c75a",
-            "isNew": true,
-            "counter": "beanjar-visits",
-            "save": { "key": "beanjar:v1", "history": "stats.history", "streak": "stats.streak" }
+            "save": {
+                "key": "mandala:v1",
+                "history": "stats.history",
+                "streak": "stats.streak"
+            }
         },
         {
             "slug": "enginedle",
@@ -66,11 +28,19 @@
             "url": "/Enginedle/",
             "pitch": "Guess the video game from the engine it was built with, its year and its studio.",
             "preview": "/Enginedle/media/preview.png",
-            "tags": ["daily", "trivia", "game dev"],
+            "tags": [
+                "daily",
+                "trivia",
+                "game dev"
+            ],
             "tape": "#9fb8ff",
             "isNew": false,
             "counter": "enginedle-visits",
-            "save": { "key": "enginedle:v1", "history": "history", "streak": "stats.currentStreak" }
+            "save": {
+                "key": "enginedle:v1",
+                "history": "history",
+                "streak": "stats.currentStreak"
+            }
         },
         {
             "slug": "determindle",
@@ -78,11 +48,19 @@
             "url": "/Determindle/",
             "pitch": "A daily guessing game for Undertale and Deltarune characters. Stay determined.",
             "preview": "/Determindle/media/preview.png",
-            "tags": ["daily", "fan game", "trivia"],
+            "tags": [
+                "daily",
+                "fan game",
+                "trivia"
+            ],
             "tape": "#ffe066",
             "isNew": false,
             "counter": "determindle-visits",
-            "save": { "key": "determindle:v1", "history": "history", "streak": "stats.currentStreak" }
+            "save": {
+                "key": "determindle:v1",
+                "history": "history",
+                "streak": "stats.currentStreak"
+            }
         },
         {
             "slug": "rezerodle",
@@ -90,7 +68,11 @@
             "url": "/ReZerodle/",
             "pitch": "The original! Guess the Re:Zero character of the day from their traits.",
             "preview": "img/rezerodle.png",
-            "tags": ["daily", "fan game", "the first one"],
+            "tags": [
+                "daily",
+                "fan game",
+                "the first one"
+            ],
             "tape": "#c9a7f2",
             "isNew": false,
             "counter": null,
