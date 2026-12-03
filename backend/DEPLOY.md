@@ -45,3 +45,6 @@ Counts start from zero on the new backend. To carry the old totals over, read th
 
 ## Privacy
 The worker stores only `key -> number`. It never stores IPs, cookies or user IDs. CORS allows only ryanbrosius.com and localhost:8080.
+
+## Ads
+AdSense needs a privacy policy page before approval: re-add a simple one when signing up.

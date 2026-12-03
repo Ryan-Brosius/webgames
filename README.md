@@ -11,7 +11,6 @@ The hub for Ryan Brosius's little daily games, in the same paper-and-line-boil s
 | `games.json` | The list of games shown on the hub. |
 | `site-config.js` | **The one config file for all games**: AdSense IDs and the stats backend. |
 | `kit/kit.js`, `kit/kit.css` | The shared daily-game kit (daily numbering, seeded random, local stats and streaks, share text, level links, anonymous counters, ad slots). Each game keeps a copy in its own `kit/` folder. |
-| `kit/privacy-template.html` | Privacy page template (replace `{{GAME}}`). |
 | `backend/` | Optional Cloudflare Worker + D1 counter backend, with `DEPLOY.md`. |
 | `img/` | Hub preview image and the ReZerodle card image. |
 
@@ -53,7 +52,7 @@ Ads are **off** until `adsenseClient` in `site-config.js` is filled in. Then eve
 1. Get AdSense approved for `ryanbrosius.com`. The `ads.txt` file must go at the domain root, which means the `Ryan-Brosius.github.io` repo.
 2. Create two display ad units (horizontal, responsive): one for below the game, one for the results card.
 3. Fill in `adsenseClient` (`ca-pub-...`) and `adSlots.belowGame` / `adSlots.endCard` in `site-config.js`, then push this repo.
-4. Turn on Google's consent message for EEA/UK visitors (AdSense → Privacy & messaging). Each game's `privacy.html` already covers ads.
+4. Turn on Google's consent message for EEA/UK visitors (AdSense → Privacy & messaging). AdSense needs a privacy policy page before approval: re-add a simple one when signing up.
 
 Keep it light: at most one ad below the game and one on the results card.
 
