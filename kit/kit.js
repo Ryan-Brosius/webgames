@@ -4,7 +4,7 @@
    - local stats, streaks, share text, countdown, toasts
    - shareable levels in the URL
    - anonymous worldwide counters (Abacus today, own Worker later)
-   - light AdSense slots driven by /games/site-config.js
+   - light AdSense slots driven by /webgames/site-config.js
    No personal data is ever sent: only anonymous +1 counters.
    ========================================================================== */
 (function () {

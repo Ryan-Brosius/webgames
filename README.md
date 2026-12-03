@@ -1,6 +1,6 @@
 # Ryan's Game Shelf
 
-**Live: https://ryanbrosius.com/games/**
+**Live: https://ryanbrosius.com/webgames/**
 
 The hub for Ryan Brosius's little daily games: a cozy room with a corkboard of games, a visitor counter and a "played today" checklist. This repo also holds the pieces every game shares.
 
@@ -42,7 +42,7 @@ The hub for Ryan Brosius's little daily games: a cozy room with a corkboard of g
 Load the shared config, then the kit, then your game:
 ```html
 <link rel="stylesheet" href="kit/kit.css">
-<script src="https://ryanbrosius.com/games/site-config.js"></script>
+<script src="https://ryanbrosius.com/webgames/site-config.js"></script>
 <script src="kit/kit.js"></script>
 <script src="js/game.js"></script>
 ```

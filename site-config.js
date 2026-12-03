@@ -1,6 +1,6 @@
 /* ==========================================================================
    ONE config file for every game on ryanbrosius.com.
-   Games load it from https://ryanbrosius.com/games/site-config.js
+   Games load it from https://ryanbrosius.com/webgames/site-config.js
 
    ADS: paste your AdSense publisher ID ('ca-pub-...') into adsenseClient,
         and the ad unit IDs into adSlots. Empty = no ads load anywhere.

@@ -30,7 +30,7 @@ Move to your own Cloudflare Worker if traffic grows, if you want control over th
    ```js
    statsBackend: { type: 'worker', base: 'https://ryanbrosius-games-stats.<you>.workers.dev' }
    ```
-   Then commit and push the `games` repo.
+   Then commit and push the `webgames` repo.
 
 Counts start from zero on the new backend. To carry the old totals over, read them from Abacus (`https://abacus.jasoncameron.dev/get/ryanbrosius.com/<key>`) and insert them with `wrangler d1 execute games-stats --remote --command "INSERT INTO counters VALUES ('<key>', <n>)"`.
 
