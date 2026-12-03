@@ -3,102 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ryan's Game Shelf · little daily games by Ryan Brosius</title>
-    <meta name="description" content="A cozy shelf of little daily games by Ryan Brosius: slice cakes, bank trick shots, pen sheep, guess the jar and more. New puzzles every midnight.">
-    <meta name="theme-color" content="#2b1c18">
-    <meta property="og:title" content="Ryan's Game Shelf">
-    <meta property="og:description" content="Little daily games, made by hand. New puzzles every midnight.">
+    <title>Web Games · Ryan Brosius</title>
+    <meta name="description" content="Little daily web games by Ryan Brosius. A new puzzle in each one every midnight.">
+    <meta name="theme-color" content="#f4ecdc">
+    <meta property="og:title" content="Web Games · Ryan Brosius">
+    <meta property="og:description" content="Little daily web games. A new puzzle in each one every midnight.">
     <meta property="og:image" content="https://ryanbrosius.com/webgames/img/preview.png">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232b1c18'/%3E%3Crect x='6' y='9' width='20' height='14' rx='4' fill='%23f6b04a'/%3E%3Ccircle cx='12' cy='16' r='2' fill='%232b1c18'/%3E%3Ccircle cx='21' cy='15' r='1.5' fill='%232b1c18'/%3E%3Ccircle cx='23' cy='18' r='1.5' fill='%232b1c18'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://ryanbrosius.com/favicon-32x32.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Fraunces, Caveat, Nunito: SIL Open Font License -->
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <!-- Bricolage Grotesque, Fredoka, Nunito: SIL Open Font License (same fonts as ryanbrosius.com) -->
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/hub.css">
 </head>
 <body>
-    <div class="lights" aria-hidden="true"><svg id="lights" viewBox="0 0 1200 90" preserveAspectRatio="none"></svg></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <!-- "boil" filters, as on ryanbrosius.com: same wobble, different seed. CSS cycles through them. -->
+    <filter id="boil-0"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="boil-1"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="17"/><feDisplacementMap in="SourceGraphic" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="boil-2"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="42"/><feDisplacementMap in="SourceGraphic" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+</svg>
+<div class="wrap">
+    <a class="home-link" href="https://ryanbrosius.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>ryanbrosius.com</a>
 
-    <header class="room">
-        <div class="window" aria-hidden="true">
-            <div class="sky">
-                <span class="moon"></span>
-                <i style="left:12%;top:20%"></i><i style="left:30%;top:58%"></i><i style="left:52%;top:28%"></i>
-                <i style="left:70%;top:66%"></i><i style="left:84%;top:16%"></i><i style="left:22%;top:80%"></i><i style="left:62%;top:84%"></i>
-                <div class="hills"></div>
-            </div>
-            <div class="frame-v"></div><div class="frame-h"></div>
-            <div class="sill">
-                <svg class="cat" id="cat" viewBox="0 0 120 64" role="img" aria-label="Leona the cat, asleep">
-                    <ellipse cx="60" cy="58" rx="50" ry="5" fill="rgba(0,0,0,.25)"/>
-                    <path d="M18 52 C14 30 40 18 64 20 C90 22 104 34 102 52 Z" fill="#e9a25a"/>
-                    <path d="M26 30 C34 26 40 32 44 26 M54 22 C60 28 66 22 72 26 M80 26 C86 30 92 28 96 36" stroke="#c97a35" stroke-width="4" fill="none" stroke-linecap="round"/>
-                    <path d="M96 52 C112 52 116 40 108 36 C104 34 100 40 104 44" stroke="#e9a25a" stroke-width="8" fill="none" stroke-linecap="round"/>
-                    <circle cx="28" cy="40" r="17" fill="#e9a25a"/>
-                    <path d="M14 30 L16 16 L26 26 Z M30 24 L40 14 L42 30 Z" fill="#e9a25a"/>
-                    <path d="M17 28 L18 20 L23 25 Z M33 24 L38 19 L39 28 Z" fill="#f5c7a0"/>
-                    <path d="M19 41 q4 3 8 0 M31 41 q4 3 8 0" stroke="#5a3420" stroke-width="2" fill="none" stroke-linecap="round"/>
-                    <path d="M27 46 l2 2 l2 -2" stroke="#5a3420" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-                    <circle cx="20" cy="46" r="3" fill="#f5a7a0" opacity=".6"/><circle cx="38" cy="46" r="3" fill="#f5a7a0" opacity=".6"/>
-                </svg>
-                <span class="zzz" aria-hidden="true">z<b>z</b><i>z</i></span>
-            </div>
-        </div>
-
-        <div class="sign-wrap">
-            <div class="sign">
-                <span class="sign-small">welcome to</span>
-                <h1>Ryan's <em>Game Shelf</em></h1>
-                <span class="sign-small">little daily games · made by hand</span>
-            </div>
-            <div class="clock" title="New puzzles at midnight, your time">
-                <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#fff4dc" stroke="#5a3420" stroke-width="3"/><path id="clock-h" d="M20 20 L20 11" stroke="#5a3420" stroke-width="3" stroke-linecap="round"/><path id="clock-m" d="M20 20 L27 20" stroke="#c8513b" stroke-width="2" stroke-linecap="round"/></svg>
-                <span>new puzzles in <b id="countdown">--:--:--</b></span>
-            </div>
-        </div>
+    <header class="head">
+        <h1 class="name">Web Games</h1>
+        <svg class="squiggle boil" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 7 Q 11 1 20 7 T 38 7 T 56 7 T 74 7 T 92 7 T 110 7 T 128 7 T 146 7 T 164 7 T 182 7 T 200 7 T 218 7 T 236 7 T 254 7 T 272 7 T 290 7 T 298 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+        <p class="about">Hi, I'm <a href="https://ryanbrosius.com">Ryan</a>, a game programmer. These are little daily games I make for fun, and each one gets a new puzzle at midnight.</p>
+        <p class="next"><svg class="icon boil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> new puzzles in <b id="countdown">--:--:--</b></p>
     </header>
 
-    <main class="wrap">
-        <section class="desk">
-            <article class="note" aria-labelledby="hi">
-                <span class="tape tape-l"></span><span class="tape tape-r"></span>
-                <h2 id="hi">Hi, I'm Ryan Brosius!</h2>
-                <p>I'm a game programmer, and I like making games and the tools underneath them. I studied Computer Science at Drexel, focusing on game development and graphics, and I still join game jams any chance I get.</p>
-                <p>This shelf is where I keep my little daily games. Every one gets a fresh puzzle at midnight, and most let you build your own levels to send to friends.</p>
-                <p class="away">Away from the keyboard: guitar <span class="doodle">🎸</span>, running D&amp;D campaigns <span class="doodle">🎲</span>, hiking <span class="doodle">🥾</span>, and my cat Leona <span class="doodle">🐈</span> (she's asleep on the windowsill).</p>
-                <a class="sig" href="https://ryanbrosius.com">~ more about me at ryanbrosius.com →</a>
-            </article>
+    <main class="grid" id="cards"></main>
 
-            <aside class="side">
-                <div class="counter-card" aria-live="polite">
-                    <div class="counter-title">visitors so far</div>
-                    <div class="odometer" id="odometer" aria-label="Visitor count"><span>·</span><span>·</span><span>·</span><span>·</span><span>·</span></div>
-                    <div class="counter-sub" id="counter-sub">counting...</div>
-                </div>
-                <div class="checklist">
-                    <div class="check-title">today's checklist <span id="check-count"></span></div>
-                    <ul id="checklist"></ul>
-                </div>
-            </aside>
-        </section>
-
-        <section class="board" aria-labelledby="shelf-title">
-            <h2 class="board-title" id="shelf-title"><span>the games</span></h2>
-            <div class="cards" id="cards"></div>
-        </section>
-
-        <footer class="foot">
-            <div class="plank">
-                <p>made with ☕ and too many fairy lights by <a href="https://ryanbrosius.com">Ryan Brosius</a></p>
-                <p class="small">Counting is anonymous: just one +1 per visit, no cookies, no personal data. · <a href="https://github.com/Ryan-Brosius/webgames">how this works</a></p>
-            </div>
-        </footer>
-    </main>
-
-    <script src="site-config.js"></script>
-    <script src="kit/kit.js"></script>
-    <script src="js/hub.js"></script>
+    <footer class="foot">
+        <svg class="squiggle" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 7 Q 11 1 20 7 T 38 7 T 56 7 T 74 7 T 92 7 T 110 7 T 128 7 T 146 7 T 164 7 T 182 7 T 200 7 T 218 7 T 236 7 T 254 7 T 272 7 T 290 7 T 298 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+        <p class="visits"><svg class="icon boil" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> <span id="visits">counting visitors…</span></p>
+        <p>hand-made with plain HTML &amp; CSS &middot; <a href="https://github.com/Ryan-Brosius/webgames" target="_blank" rel="noopener">source</a></p>
+    </footer>
+</div>
+<script src="site-config.js"></script>
+<script src="kit/kit.js"></script>
+<script src="js/hub.js"></script>
 </body>
 </html>

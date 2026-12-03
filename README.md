@@ -1,8 +1,8 @@
-# Ryan's Game Shelf
+# Web Games
 
 **Live: https://ryanbrosius.com/webgames/**
 
-The hub for Ryan Brosius's little daily games: a cozy room with a corkboard of games, a visitor counter and a "played today" checklist. This repo also holds the pieces every game shares.
+The hub for Ryan Brosius's little daily games, in the same paper-and-line-boil style as ryanbrosius.com: a short intro, a grid of game cards (from `games.json`) and a small anonymous visitor count. This repo also holds the pieces every game shares.
 
 ## What's here
 | Path | What it is |
