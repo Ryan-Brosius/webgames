@@ -91,3 +91,19 @@ a { color: var(--teal); font-weight: 700; text-decoration: none; }
     .grid { grid-template-columns: 1fr; gap: 20px; }
     .about { font-size: 1.02rem; }
 }
+
+/* ---------- visitors + weekly chart ---------- */
+.visitors { display: flex; flex-direction: column; align-items: center; gap: 2px; margin-top: 12px; }
+.visits { margin: 0; color: var(--ink-soft); font-weight: 700; font-size: 0.95rem; }
+.visits .icon { color: var(--teal); }
+.week { margin: 0; display: flex; flex-direction: column; align-items: center; }
+.week svg { width: 196px; height: 64px; overflow: visible; }
+.week .bar { fill: var(--lemon); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; animation: boil 0.5s steps(1) infinite; cursor: default; }
+.week .bar.today { fill: var(--coral); }
+.week .bar.none { fill: none; stroke: var(--paper-3); stroke-dasharray: 3 3; }
+.week .bar.on { fill: var(--teal); }
+.week .base { stroke: var(--ink); stroke-width: 2; stroke-linecap: round; fill: none; animation: boil 0.5s steps(1) infinite; }
+.week .lbl { font: 700 9px "Nunito", sans-serif; fill: var(--ink-soft); text-anchor: middle; }
+.week .hit { fill: transparent; }
+.week figcaption { font-size: 0.78rem; color: var(--ink-soft); min-height: 1.3em; }
+@media (prefers-reduced-motion: reduce) { .week .bar, .week .base { animation: none; } }

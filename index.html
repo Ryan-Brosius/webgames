@@ -32,6 +32,13 @@
         <h1 class="name">Web Games</h1>
         <svg class="squiggle boil" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 7 Q 11 1 20 7 T 38 7 T 56 7 T 74 7 T 92 7 T 110 7 T 128 7 T 146 7 T 164 7 T 182 7 T 200 7 T 218 7 T 236 7 T 254 7 T 272 7 T 290 7 T 298 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
         <p class="about">Hi, I'm <a href="https://ryanbrosius.com">Ryan</a>, a game programmer. These are little daily games I make for fun, and each one gets a new puzzle at midnight.</p>
+        <div class="visitors">
+            <p class="visits"><svg class="icon boil" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> <span id="visits">counting visitors…</span></p>
+            <figure class="week" id="week" hidden>
+                <svg id="week-svg" viewBox="0 0 196 64" role="img" aria-label="Visits to this page over the last 7 days"></svg>
+                <figcaption id="week-cap">this page, last 7 days</figcaption>
+            </figure>
+        </div>
         <p class="next"><svg class="icon boil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> new puzzles in <b id="countdown">--:--:--</b></p>
     </header>
 
@@ -39,7 +46,6 @@
 
     <footer class="foot">
         <svg class="squiggle" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 7 Q 11 1 20 7 T 38 7 T 56 7 T 74 7 T 92 7 T 110 7 T 128 7 T 146 7 T 164 7 T 182 7 T 200 7 T 218 7 T 236 7 T 254 7 T 272 7 T 290 7 T 298 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
-        <p class="visits"><svg class="icon boil" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> <span id="visits">counting visitors…</span></p>
         <p>hand-made with plain HTML &amp; CSS &middot; <a href="https://github.com/Ryan-Brosius/webgames" target="_blank" rel="noopener">source</a></p>
     </footer>
 </div>
