@@ -1,6 +1,18 @@
 {
     "games": [
         {
+            "slug": "mandala",
+            "title": "Mandala",
+            "url": "/Mandala/",
+            "pitch": "Drag a seed across the complex plane until your fractal blooms into today's pattern.",
+            "preview": "/Mandala/media/preview.png",
+            "tags": ["daily", "math", "fractals", "creator", "world stats"],
+            "tape": "#c9a7f2",
+            "isNew": true,
+            "counter": "mandala-visits",
+            "save": { "key": "mandala:v1", "history": "stats.history", "streak": "stats.streak" }
+        },
+        {
             "slug": "halvsies",
             "title": "Halvsies",
             "url": "/Halvsies/",
